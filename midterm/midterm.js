@@ -272,9 +272,9 @@ function mousePressed() {
 
 //If I were to click the side with healthy food I gain a score and vice versa 
 //for x 65 through 170 and for y 170 through 275 
-   if (mouseX >= 65 && mouseX <= 170 && mouseY >= 170 && mouseY <= 275) { 
-         if (healthyleft == true) {
-    score = score + 1 
+if (mouseX >= 65 && mouseX <= 170 && mouseY >= 170 && mouseY <= 275) { 
+if (healthyleft == true) {
+score = score + 1 
 } else {
   lives = lives - 1 
 }
@@ -284,9 +284,9 @@ changeFood()
    }
 
 //right side
-   else if (mouseX >= 230 && mouseX <= 335 && mouseY >= 170 && mouseY <= 275) {
-      if (healthyleft == false) {
-      score = score + 1 
+else if (mouseX >= 230 && mouseX <= 335 && mouseY >= 170 && mouseY <= 275) {
+if (healthyleft == false) {
+score = score + 1 
 } else {
   lives = lives - 1;
 }
